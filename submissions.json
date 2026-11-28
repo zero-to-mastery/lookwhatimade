@@ -45,5 +45,11 @@
         "project_description": "All-in-one personal finance app for a single household.",
         "project_url": "https://demo.edgarchavez.dev/",
         "project_author": "Edgar Chavez"
+    },
+    {
+        "project_name": "Study Time Tracker",
+        "project_description": "A command-line Python app to track study sessions. Start and stop a timer and it saves your total study time in a JSON file. Includes a Windows exe.",
+        "project_author": "baraaob",
+        "project_url": "https://github.com/baraaob/study-time-tracker"
     }
 ]
